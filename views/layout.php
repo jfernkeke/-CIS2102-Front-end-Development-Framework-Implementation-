@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f7f2">
-  <meta name="description" content="Honest food reviews from people who actually tried the dish. Discover your next favorite at Restospect.">
-  <title><?= e(ucfirst($page)) ?> | Restospect</title>
+  <meta name="description" content="Honest food reviews from people who actually tried the dish. Discover your next favorite at Retrospect.">
+  <title><?= e(ucfirst($page)) ?> | Retrospect</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -14,7 +14,7 @@
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="./" aria-label="Restospect home"><span class="brand-mark">r<span>.</span></span><span>restospect</span></a>
+    <a class="brand" href="./" aria-label="Retrospect home"><span class="brand-mark">R<span>.</span></span><span>Retrospect</span></a>
     <nav class="main-nav" aria-label="Main navigation">
       <a class="<?= $page === 'home' ? 'active' : '' ?>" href="./">Home</a>
       <a class="<?= $page === 'discover' ? 'active' : '' ?>" href="?page=discover">Discover</a>
@@ -43,9 +43,9 @@
   </main>
 
   <footer class="site-footer">
-    <a class="brand brand-footer" href="./"><span class="brand-mark">r<span>.</span></span><span>restospect</span></a>
+    <a class="brand brand-footer" href="./"><span class="brand-mark">R<span>.</span></span><span>Retrospect</span></a>
     <p>Good food deserves an honest review.</p>
-    <span>© <?= date('Y') ?> Restospect</span>
+    <span>© <?= date('Y') ?> Retrospect</span>
   </footer>
   <script src="assets/app.js" defer></script>
 </body>
