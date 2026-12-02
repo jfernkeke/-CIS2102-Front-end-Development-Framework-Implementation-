@@ -6,11 +6,11 @@ if (session_status() !== PHP_SESSION_ACTIVE) {
     session_start();
 }
 
-$host = getenv('DB_HOST') ?: '127.0.0.1';
+$host = getenv('DB_HOST') ?: 'localhost';
 $port = getenv('DB_PORT') ?: '3306';
-$name = getenv('DB_NAME') ?: 'restospect';
-$user = getenv('DB_USER') ?: 'root';
-$password = getenv('DB_PASSWORD') ?: '';
+$name = getenv('DB_NAME') ?: 's11400246_restospect';
+$user = getenv('DB_USER') ?: 's11400246_restospect';
+$password = getenv('DB_PASSWORD') ?: 'Restopectpassword1234!';
 
 try {
     $pdo = new PDO(
